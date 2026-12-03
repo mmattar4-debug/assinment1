@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Teal brand, light -->
+    <color name="teal_primary">#FF00695C</color>
+    <color name="teal_on_primary">#FFFFFFFF</color>
+    <color name="teal_container">#FFB2DFDB</color>
+    <color name="teal_on_container">#FF00201C</color>
+    <color name="amber_tertiary">#FFB26A00</color>
+    <color name="sand_background">#FFF6F8F7</color>
+
+    <!-- Teal brand, dark -->
+    <color name="teal_primary_night">#FF80CBC4</color>
+    <color name="teal_on_primary_night">#FF003731</color>
+    <color name="teal_container_night">#FF00504A</color>
+    <color name="teal_on_container_night">#FFB2DFDB</color>
+    <color name="amber_tertiary_night">#FFFFB95C</color>
+    <color name="sand_background_night">#FF101413</color>
+
+    <!-- Priority -->
+    <color name="prio_low">#FF43A047</color>
+    <color name="prio_medium">#FF1E88E5</color>
+    <color name="prio_high">#FFFB8C00</color>
+    <color name="prio_critical">#FFE53935</color>
+
+    <!-- Status -->
+    <color name="state_pending">#FF8D6E63</color>
+    <color name="state_in_progress">#FF1E88E5</color>
+    <color name="state_completed">#FF2E7D32</color>
+</resources>

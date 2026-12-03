@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">TaskDesk</string>
+
+    <!-- Home -->
+    <string name="home_title">TaskDesk</string>
+    <string name="home_greeting">Your field work at a glance</string>
+    <plurals name="tasks_total">
+        <item quantity="one">%d task in total</item>
+        <item quantity="other">%d tasks in total</item>
+    </plurals>
+    <string name="stat_pending">Waiting</string>
+    <string name="stat_active">Active</string>
+    <string name="stat_done">Done</string>
+    <string name="empty_heading">Nothing here yet</string>
+    <string name="empty_hint">Use the + button to log your first task.</string>
+    <string name="cd_new_task">New task</string>
+    <string name="cd_photo">Task photo</string>
+
+    <!-- New task -->
+    <string name="new_title">Create task</string>
+    <string name="field_title">What needs doing?</string>
+    <string name="field_place">Where?</string>
+    <string name="section_priority">Priority</string>
+    <string name="section_status">Starting status</string>
+    <string name="section_photo">Photo</string>
+    <string name="photo_add">Add a photo</string>
+    <string name="photo_add_hint">Optional · tap to choose from your gallery</string>
+    <string name="photo_remove">Remove photo</string>
+    <string name="action_save">Save task</string>
+    <string name="err_title">A title is required</string>
+    <string name="err_place">A location is required</string>
+    <string name="msg_photo_failed">That image could not be opened. Please pick another.</string>
+    <string name="msg_saved">Task created</string>
+    <string name="discard_q">Leave without saving?</string>
+    <string name="discard_detail">What you typed will be thrown away.</string>
+    <string name="action_discard">Leave</string>
+    <string name="action_keep">Stay</string>
+
+    <!-- Labels -->
+    <string name="priority_low">Low</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_high">High</string>
+    <string name="priority_critical">Critical</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_in_progress">In Progress</string>
+    <string name="status_completed">Completed</string>
+
+    <!-- Details -->
+    <string name="details_title">Task</string>
+    <string name="label_place">Location</string>
+    <string name="label_created">Logged on</string>
+    <string name="action_start">Start work</string>
+    <string name="action_complete">Complete</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="delete_q">Delete this task?</string>
+    <string name="delete_detail">The task and its photo will be removed for good.</string>
+    <string name="msg_deleted">Task removed</string>
+    <string name="msg_status">Marked as %s</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_close">Close</string>
+</resources>
